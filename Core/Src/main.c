@@ -93,10 +93,6 @@ int main(void)
   /* USER CODE BEGIN SysInit */
 
   /* USER CODE END SysInit */
- ///111
-
-
- 
 
   /* Initialize all configured peripherals */
   MX_GPIO_Init();
@@ -111,7 +107,7 @@ int main(void)
   // 普通显示（会用背景色擦除）
   lcd_show_str(0,0,12,(uint8_t *)"Hello STM32F407!",RED);					   	//初始化
 
-  LED2_ON();
+
 
 
   
